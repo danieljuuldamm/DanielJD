@@ -2,7 +2,11 @@
 
 *Produceret 30. september 2026 med Higgsfield.*
 
-**Færdig video (1080p, 5:02):** https://d2ol7oe51mr4n9.cloudfront.net/user_3K3pOvxTp8aUVOzCzQXQoQxGxEV/1167b98e-633d-4fa1-9f2c-ab6fe5cacd6d.mp4
+**Færdig video v2 med nyt hook (1080p, 5:14):** https://d2ol7oe51mr4n9.cloudfront.net/user_3K3pOvxTp8aUVOzCzQXQoQxGxEV/04c39aaa-197d-4434-b561-e6b33b107d0f.mp4
+
+*Version 1 uden det nye hook (5:02):* https://d2ol7oe51mr4n9.cloudfront.net/user_3K3pOvxTp8aUVOzCzQXQoQxGxEV/1167b98e-633d-4fa1-9f2c-ab6fe5cacd6d.mp4
+
+**Nyt hook (v2, 70/100 i hookscore, formlen "The Question"):** "Before you take another sip of water, look down. Six hundred kilometers below you, there may be as much water as in every ocean combined. But how could anyone know?" Det vises over et nyt billede af et vandglas med Jorden i snit nedenunder. Den gamle åbning (37/100) er nu linje 2. Prisen var ca. 2,65 credits (1 billede og 1 speak-linje).
 
 ## Opskrift (blandet produktion)
 
